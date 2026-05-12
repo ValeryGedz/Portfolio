@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts-online.ru/fonts/delaghen">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <!-- Верхнее меню -->
+    <div class="page-grid">
+        <header class="header">
+            <div class="container header__container">
+                <div class="logo">
+                    <a href="projects.html"><span>Меню:</span></a>
+                </div>
+                <button class="burger" id="burgerBtn" aria-label="Меню">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+                <nav class="nav" id="navMenu">
+                    <ul class="nav__list">
+                        <li><a href="index.html" class="nav__link">Главная</a></li>
+                        <li><a href="projects.html" class="nav__link active">Проекты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main">
+            <!-- Раздел Projects -->
+            <section id="projects" class="projects-section">
+
+                <h2>Проекты</h2>
+
+                <div class="projects-container">
+
+                    <!-- Карточка 1 -->
+                    <div class="project-card">
+                        <h3>Сайт-портфолио</h3>
+                        <p>
+                            Разработка адаптивного персонального сайта-портфолио с использованием HTML и CSS.
+                        </p>
+
+                        <div class="project-tech">
+                            HTML • CSS
+                        </div>
+
+                        <a href="#" class="project-btn">Подробнее</a>
+                    </div>
+
+                    <!-- Карточка 2 -->
+                    <div class="project-card">
+                        <h3>ToDo List</h3>
+                        <p>
+                            Приложение для управления задачами с возможностью добавления и удаления задач.
+                        </p>
+
+                        <div class="project-tech">
+                            JavaScript
+                        </div>
+
+                        <a href="#" class="project-btn">Подробнее</a>
+                    </div>
+
+                    <!-- Карточка 3 -->
+                    <div class="project-card">
+                        <h3>Telegram-бот</h3>
+                        <p>
+                            Учебный Telegram-бот для автоматизации ответов и обработки пользовательских команд.
+                        </p>
+
+                        <div class="project-tech">
+                            Python
+                        </div>
+
+                        <a href="#" class="project-btn">Подробнее</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container footer__inner">
+                <p>Гедзь Валерия</p>
+                <div class="footer__links">
+                    <a href="https://vk.com/lerka_lol">
+                        <i class="fa-brands fa-vk"></i>
+                        <span>ВКонтакте</span>
+                    </a>
+                    <a href="http://github.com">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="mailto:lera.gedz02@gmail.com">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>lera.gedz02@gmail.com</span>
+                    </a>
+                </div>
+            </div>
+        </footer>

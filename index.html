@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts-online.ru/fonts/delaghen">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer"
+    />
+
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <!-- Верхнее меню -->
+    <div class="page-grid">
+        <header class="header">
+            <div class="container header__container">
+                <div class="logo">
+                    <a href="index.html"><span>Меню:</span></a>
+                </div>
+                <button class="burger" id="burgerBtn" aria-label="Меню">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+                <nav class="nav" id="navMenu">
+                    <ul class="nav__list">
+                        <li><a href="index.html" class="nav__link active">Главная</a></li>
+                        <li><a href="projects.html" class="nav__link">Проекты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <!-- Раздел 1: Обо мне -->
+            <section class="hero-section">
+                <div class="text">
+                    <h2>Здравствуйте! Меня зовут Гедзь Валерия 👋</h2>
+                    <p>Я студентка второго курса направления: "Прикладная информатика" в Санкт-Петербургском Государственном Университете Промышленных Технологий и Дизайна (СПБГУПТД). В Данном портфолио Вы найдете всю необходимую обо мне информацию.</p>
+
+                    <div class="links">
+                        <a href="#skills">
+                            <i class="fa-solid fa-code"></i>
+                            <span>Навыки</span>
+                        </a>
+
+                        <a href="#Обо мне">
+                            <i class="fa-solid fa-pen"></i>
+                            <span>Обо мне</span>
+                        </a>
+
+                        <a href="#Свяжитесь со мной.">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Свяжитесь со мной.</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="headshot">
+                    <img src="images/фото.jpg" alt="Фото Гедзь Валерии">
+                </div>
+            </section>
+
+            <!-- Раздел 2: Навыки -->
+            <section id="skills" class="skills-section">
+                <h2>Навыки</h2>
+                <div class="text">
+                    На данный момент у меня есть базовые навыки в программировании, которые я с каждым днем стараюсь улучшать. Языки программировани, на которых я работала:
+                </div>
+
+                <div class="cells">
+                    <div class="cell">
+                        <img src="images/html-logo.webp" alt="html logo">
+                        <span>HTML</span>
+                    </div>
+
+                    <div class="cell">
+                        <img src="images/css-logo.webp" alt="css logo">
+                        <span>CSS</span>
+                    </div>
+
+                    <div class="cell">
+                        <img src="images/javascript-logo.webp" alt="javascript logo">
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="cell">
+                        <img src="images/Лого Python.jpg" alt="Python logo">
+                        <span>Python</span>
+                    </div>
+
+                    <div class="cell">
+                        <img src="images/Лого Java.jpg" alt="Java logo">
+                        <span>Java</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Раздел 3: Обо мне -->
+            <section id="Обо мне" class="testimony-section">
+                <h2>Обо мне</h2>
+
+                <div class="group">
+                    <div class="person-details">
+                        <img src="images/инженер ПТО.jpg">
+                        <p>Гедзь Валерия</p>
+                        <p>Инженер ПТО.</p>
+                    </div>
+
+                    <div class="text">
+                        Мой профессиональный путь начался в сфере строительства и технического сопровождения проектов, где я более 2-х лет работала инженером ПТО. Этот опыт помог развить аналитическое мышление, структурный подход к задачам и навыки работы с документацией и данными.
+                        Сейчас я продолжаю профессиональное развитие в области прикладной информатики. Осваиваю современные IT-инструменты и стремлюсь объединить технический опыт с цифровыми технологиями для создания эффективных и практичных решений.
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container footer__inner">
+                <p>Гедзь Валерия</p>
+                <div class="footer__links">
+                    <a href="https://vk.com/lerka_lol">
+                        <i class="fa-brands fa-vk"></i>
+                        <span>ВКонтакте</span>
+                    </a>
+                    <a href="http://github.com">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="mailto:lera.gedz02@gmail.com">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>lera.gedz02@gmail.com</span>
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
